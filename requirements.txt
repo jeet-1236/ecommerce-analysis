@@ -1,0 +1,74 @@
+# Base Data Science
+pandas>=2.0.0
+numpy>=1.23.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+xgboost>=1.7.0
+shap>=0.41.0
+
+# Statistical Analysis
+statsmodels>=0.14.0
+
+# Dashboard
+streamlit>=1.20.0
+
+# ==========================================  
+# PHASE A UPGRADES: Advanced NLP & Market Basket
+# ==========================================
+
+# NLP & Transformers (for sentiment analysis on reviews)
+transformers>=4.30.0
+torch>=2.0.0  # PyTorch for transformers
+sentencepiece>=0.1.99  # Required by some BERT models
+
+# Topic Modeling
+bertopic>=0.15.0
+umap-learn>=0.5.3  # Required by BERTopic
+hdbscan>=0.8.29  # Required by BERTopic
+
+# Market Basket Analysis
+mlxtend>=0.22.0
+
+# Network Visualization
+networkx>=3.1
+
+# ==========================================
+# PHASE B: RecSys, Time Series, Survival (NOW ACTIVE)
+# ==========================================
+
+# Time Series Forecasting
+prophet>=1.1.4
+# neuralprophet>=0.6.2  # Alternative to Prophet
+# pytorch-forecasting>=1.0.0  # Advanced forecasting
+
+# Recommendation Systems  
+# surprise>=0.1  # Collaborative filtering library
+# implicit>=0.7.0  # Fast implicit feedback RecSys
+
+# Survival Analysis
+lifelines>=0.27.7
+
+# ==========================================
+# PHASE C: Anomaly Detection, LSTM, Production (NOW ACTIVE)
+# ==========================================
+
+# Anomaly Detection
+# pyod>=1.1.0  # Python Outlier Detection library
+
+#Deep Learning already included from Phase A (torch)
+# TensorFlow is used for NCF, LSTM, AutoEncoder
+
+# Production & MLOps
+# redis>=4.6.0
+# docker  # Not a Python package, install separately
+
+# API Development
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
